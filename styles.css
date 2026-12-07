@@ -18,11 +18,10 @@ header {
 /* Main heading style */
 h1 {
     color: #30205C;
-    text-align: center;
     font-size: 36px;
     font-weight: bold;
     margin-bottom: 15px;
-    letter-spacing: 2px;
+    letter-spacing: 4px;
 }
 
 /* Subheading style */
@@ -38,6 +37,31 @@ h2 {
 /* Paragraph text color */
 .my-text {
     color: #5b41a3;
+}
+/* Navigation layout */
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 100%;
+}
+/* Navigation link styles */
+nav a {
+    flex: 0 0 130px;
+    background-color: #7546C8;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+/* Navigation hover effect */
+nav a:hover {
+    background-color: #56309B;
+    transform: translateY(-3px);
 }
 
 /* GitHub link */
@@ -63,15 +87,21 @@ a:hover {
 main {
     max-width: 900px;
     margin: 30px auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
 }
 
 /* Personal page sections */
 section {
     background-color: #FFFFFF;
     padding: 25px;
-    margin-bottom: 25px;
     border-radius: 15px;
     box-shadow: 0 4px 15px rgba(80, 50, 120, 0.18);
+    flex: 1 1 280px;
 }
 
 /* Unordered list styling */
@@ -94,6 +124,7 @@ li {
     border-left: 4px solid #A78BFA;
     color: #44404F;
     font-size: 16px;
+    transition: 0.3s;
 }
 
 /* List item hover effect */
@@ -119,10 +150,10 @@ footer {
         padding: 15px;
     }
     h1 {
-        font-size: 12px;
+        font-size: 24px;
     }
     h2 {
-        font-size: 15px;
+        font-size: 20px;
     }
     section {
         padding: 18px;
@@ -135,6 +166,6 @@ footer {
         padding: 10px 18px;
     }
     li {
-        font-size: 10px;
+        font-size: 14px;
     }
 }
